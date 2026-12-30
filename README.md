@@ -10,9 +10,9 @@ I build web and software projects, exploring personal knowledge systems, mobile 
 
 **[Raksha](https://github.com/Astr280/raksha-v2)** — An Android-first, offline-first scam-intervention app built in Kotlin.
 
-**[Potato Disease Classification](https://github.com/Astr280/potato-disease-classification)** — An end-to-end leaf disease classification pipeline using PyTorch and a Streamlit UI.
+**[Potato Disease Classification](https://github.com/Astr280/potato-disease-classification)** — A PyTorch and Streamlit leaf-disease classification pipeline; **top 10 at a hackathon**.
 
-**[AegisML Threatshield](https://github.com/Astr280/AegisML-Threatshield)** — A malware analysis and detection project.
+**[AegisML Threatshield](https://github.com/Astr280/AegisML-Threatshield)** — A Flask dashboard comparing ML classifiers on Android app features.
 
 ## Technologies in my projects
 
