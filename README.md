@@ -1,16 +1,21 @@
-## Hi there 👋
+# Astr280
 
-<!--
-**Astr280/Astr280** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering student | Aspiring software engineer**
 
-Here are some ideas to get you started:
+I build web and software projects, exploring personal knowledge systems, mobile safety and applied machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+**[MemoryAI](https://github.com/Astr280/MemoryAI)** — A RAG-ready personal knowledge system built with Next.js, TypeScript, Supabase and pgvector.
+
+**[Raksha](https://github.com/Astr280/raksha-v2)** — An Android-first, offline-first scam-intervention app built in Kotlin.
+
+**[Potato Disease Classification](https://github.com/Astr280/potato-disease-classification)** — An end-to-end leaf disease classification pipeline using PyTorch and a Streamlit UI.
+
+**[AegisML Threatshield](https://github.com/Astr280/AegisML-Threatshield)** — A malware analysis and detection project.
+
+## Technologies in my projects
+
+**Languages:** TypeScript, JavaScript, Python, Kotlin
+
+**Frameworks & tools:** Next.js, Supabase, PostgreSQL, PyTorch, Streamlit
