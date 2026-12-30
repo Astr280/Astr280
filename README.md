@@ -12,7 +12,7 @@ I build web and software projects, exploring personal knowledge systems, mobile 
 
 **[Potato Disease Classification](https://github.com/Astr280/potato-disease-classification)** — A PyTorch and Streamlit leaf-disease classification pipeline; **top 10 at a hackathon**.
 
-**[AegisML Threatshield](https://github.com/Astr280/AegisML-Threatshield)** — A Flask dashboard comparing ML classifiers on Android app features.
+**[AegisML Threatshield](https://github.com/Astr280/AegisML-Threatshield)** — An Android malware detection system using ML classifiers on app features, with a Flask interface for predictions and evaluation.
 
 ## Technologies in my projects
 
